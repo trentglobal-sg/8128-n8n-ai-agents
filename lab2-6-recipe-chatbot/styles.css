@@ -1,0 +1,12 @@
+    body {
+      background: #f8f9fa;
+    }
+
+    #messages {
+      min-height: 0;
+    }
+
+    .message {
+      max-width: 85%;
+      overflow-wrap: anywhere;
+    }
